@@ -136,17 +136,6 @@ Status: published
 <ul class="cal-list">
 
   <li class="cal-entry">
-    <span class="cal-date">Sat Dec 5</span>
-    <div class="cal-body">
-      <div class="cal-title-row">
-        <span class="cal-symbol">▼</span>
-        <a class="cal-title" href="https://partiful.com/e/sV7xuH1Z9qGsi8X9OP59" target="_blank" rel="noopener" style="color: var(--text);">Muted Freq</a>
-      </div>
-      <div class="cal-meta">Nanae Itoi, Kanami Kusajima and JLash</div>
-    </div>
-  </li>
-
-  <li class="cal-entry">
     <span class="cal-date">Fri Dec 11</span>
     <div class="cal-body">
       <div class="cal-title-row">
@@ -165,17 +154,6 @@ Status: published
         <a class="cal-title" href="https://pools.events/event/cS6NqYlS/" target="_blank" rel="noopener" style="color: var(--text);">DRIFT presents 502 Bad Gateway</a>
       </div>
       <div class="cal-meta">A live video music opera</div>
-    </div>
-  </li>
-
-  <li class="cal-entry">
-    <span class="cal-date">Sep&ndash;Nov</span>
-    <div class="cal-body">
-      <div class="cal-title-row">
-        <span class="cal-symbol">✎</span>
-        <a class="cal-title" href="https://www.instagram.com/verminunrest/p/Db_J2dykXWB/" target="_blank" rel="noopener" style="color: var(--text);">Interbeing: Butoh + Contact Improvisation</a>
-      </div>
-      <div class="cal-meta">Saturday workshops &middot; Led by Eilish Henderson</div>
     </div>
   </li>
 
