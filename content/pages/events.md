@@ -8,6 +8,22 @@ Status: published
 
   <div class="event-block">
     <div class="center-media">
+      <img src="/images/DRIFT_502BadGateway.webp" alt="DRIFT presents 502 Bad Gateway">
+    </div>
+    <p class="event-datetime">Wednesday December 16</p>
+    <h3 class="event-title"><a href="https://pools.events/event/cS6NqYlS/drift-presents-502-bad-gateway" target="_blank" rel="noopener">DRIFT presents 502 Bad Gateway</a></h3>
+    <div class="event-text">
+      <p>SUPR OMEN welcomes <a href="https://502.haus/" target="_blank" rel="noopener">502 Bad Gateway</a> for <a href="https://supromen.com/curatorial-programs/" target="_blank" rel="noopener">DRIFT</a>, a curated program showcasing live-works by artists who push to the edge of the edge of their discipline.</p>
+      <p>For DRIFT, 502 Bad Gateway debuts Illuminators of the Holophote Library, their live videomusic opera. Illuminators is a game engine based realtime performance following a pair of monks traveling through an open world environment as they attempt to chronicle the history of mankind and anthologize the events of their journey upon their return to a library floating in the sky.</p>
+      <p>Join us for a night of live music, synchronized dance, and a Q&amp;A with <a href="https://www.instagram.com/sam.rolfes/" target="_blank" rel="noopener">Sam Rolfes</a> about realtime club theater.</p>
+      <p>502 Bad Gateway is the artist duo of Alexander Baumann and Robert Ruth, whose collaborative artistic disciplines include motion capture performance, oil painting, 3D game development, sculpture, vintage tech restoration, building audio synthesizers, animation, and filmmaking. Their practice focuses on integrating their artistic methods with deprecated technologies from many different eras, drawing on the history of usage to underline the intent of the work.</p>
+      <p>With a foot in the world of experimental film and live performance, and the other in fine art and installation, 502 Bad Gateway desires to break the traditionally static, immutable nature of gallery work, by incorporating the real-time responsiveness of interactive live performance.</p>
+      <p><a href="https://pools.events/event/cS6NqYlS/drift-presents-502-bad-gateway" target="_blank" rel="noopener">TICKETS AVAILABLE NOW</a></p>
+    </div>
+  </div>
+
+  <div class="event-block">
+    <div class="center-media">
       <img src="/images/RINSE_December_2026.webp" alt="RINSE presents Isabel Boutiette, Ben Gassman, Tobi Kassim, Kimiko Tanabe">
     </div>
     <p class="event-datetime">Thursday December 3</p>
