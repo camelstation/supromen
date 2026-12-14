@@ -136,17 +136,6 @@ Status: published
 <ul class="cal-list">
 
   <li class="cal-entry">
-    <span class="cal-date">Fri Dec 11</span>
-    <div class="cal-body">
-      <div class="cal-title-row">
-        <span class="cal-symbol">△</span>
-        <a class="cal-title" href="https://www.tickettailor.com/events/shadowswell/2343425" target="_blank" rel="noopener" style="color: var(--text);">DUSK DOG</a>
-      </div>
-      <div class="cal-meta">A Performance and Screening</div>
-    </div>
-  </li>
-
-  <li class="cal-entry">
     <span class="cal-date">Wed Dec 16</span>
     <div class="cal-body">
       <div class="cal-title-row">
